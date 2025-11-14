@@ -11,3 +11,22 @@ function signup(userName) {
 
 console.log(signup("khushi")); 
 console.log(signup("anjali"));
+
+function login(userName, password) {
+    let users = ["khushi", "riya", "neha"];  // same users array
+    let correctPassword = "Emp@123";
+
+    if (!users.includes(userName)) {
+        return "User Not Found, Please Signup";
+    }
+
+    if (password !== correctPassword) {
+        return "Wrong Password...";
+    }
+
+    return "Login Successful...";
+}
+
+console.log(login("khushi", "Emp@123"));
+console.log(login("riya", "wrong"));
+console.log(login("unknown", "Emp@123"));
